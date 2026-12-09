@@ -37,6 +37,7 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             style="@style/Cnr.Avatar"
+            android:id="@+id/avatar_cliente"
             android:text="@string/cnr_lm"
             android:contentDescription="@string/cnr_lucas_martins" />
 

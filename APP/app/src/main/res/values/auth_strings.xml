@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_email_invalid">Informe um e-mail válido.</string>
+    <string name="auth_enter_password">Informe sua senha.</string>
+    <string name="auth_password_hint">Sua senha</string>
+    <string name="auth_enter_name">Informe seu nome completo.</string>
+    <string name="auth_weak_password">Use uma senha de pelo menos 6 caracteres que atenda à política de senha.</string>
+    <string name="auth_invalid_credentials">E-mail ou senha inválidos.</string>
+    <string name="auth_sign_in_failed">Não foi possível entrar. Tente novamente.</string>
+    <string name="auth_create_failed">Não foi possível criar a conta. Confira os dados ou tente entrar.</string>
+    <string name="auth_network_failed">Não foi possível conectar. Confira sua internet e tente novamente.</string>
+    <string name="auth_too_many_requests">Muitas tentativas. Aguarde um pouco e tente novamente.</string>
+    <string name="auth_name_save_failed">Sua conta foi criada, mas o nome não pôde ser salvo.</string>
+    <string name="auth_creating_account">Criando conta…</string>
+    <string name="auth_signing_in">Entrando…</string>
+    <string name="auth_hide_password">Ocultar</string>
+    <string name="auth_greeting">Olá, %1$s.</string>
+    <string name="auth_greeting_generic">Bem-vindo</string>
+</resources>

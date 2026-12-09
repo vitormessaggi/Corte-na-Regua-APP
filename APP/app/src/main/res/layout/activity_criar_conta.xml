@@ -99,32 +99,10 @@
                     android:id="@+id/cadastro_nome"
                     style="@style/Cnr.Input"
                     android:hint="@string/cnr_seu_nome"
+                    android:autofillHints="personName"
                     android:inputType="textCapWords"
-                    android:maxLines="1" />
-            </FrameLayout>
-
-            <Space
-                android:layout_width="1dp"
-                android:layout_height="12dp" />
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                style="@style/Cnr.Label"
-                android:text="@string/cnr_celular"
-                android:labelFor="@id/cadastro_celular" />
-
-            <FrameLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="6dp">
-                <androidx.appcompat.widget.AppCompatEditText
-                    android:layout_width="match_parent"
-                    android:layout_height="40dp"
-                    android:id="@+id/cadastro_celular"
-                    style="@style/Cnr.Input"
-                    android:hint="@string/cnr_11_99999_9999"
-                    android:inputType="phone"
+                    android:imeOptions="actionNext"
+                    android:maxLength="100"
                     android:maxLines="1" />
             </FrameLayout>
 
@@ -149,7 +127,9 @@
                     android:id="@+id/cadastro_email"
                     style="@style/Cnr.Input"
                     android:hint="@string/cnr_voce_exemplo_com"
+                    android:autofillHints="newUsername"
                     android:inputType="textEmailAddress"
+                    android:imeOptions="actionNext"
                     android:maxLines="1" />
             </FrameLayout>
 
@@ -174,7 +154,10 @@
                     android:id="@+id/cadastro_senha"
                     style="@style/Cnr.Input"
                     android:hint="@string/cnr_pelo_menos_6_caracteres"
+                    android:autofillHints="newPassword"
                     android:inputType="textPassword"
+                    android:imeOptions="actionDone"
+                    android:saveEnabled="false"
                     android:maxLines="1"
                     android:paddingEnd="70dp" />
 
@@ -199,6 +182,16 @@
                 style="@style/Cnr.Primary"
                 android:id="@+id/criar_conta_botao"
                 android:text="@string/cnr_criar_conta" />
+
+            <TextView
+                android:id="@+id/auth_feedback"
+                style="@style/Cnr.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:accessibilityLiveRegion="polite"
+                android:textColor="@color/cnr_danger"
+                android:visibility="gone" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>

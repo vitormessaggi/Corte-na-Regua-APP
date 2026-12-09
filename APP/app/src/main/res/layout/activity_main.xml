@@ -85,7 +85,9 @@
                     android:id="@+id/login_email"
                     style="@style/Cnr.Input"
                     android:hint="@string/cnr_voce_exemplo_com"
+                    android:autofillHints="username"
                     android:inputType="textEmailAddress"
+                    android:imeOptions="actionNext"
                     android:maxLines="1" />
             </FrameLayout>
 
@@ -109,8 +111,11 @@
                     android:layout_height="40dp"
                     android:id="@+id/login_senha"
                     style="@style/Cnr.Input"
-                    android:hint="@string/cnr_pelo_menos_6_caracteres"
+                    android:hint="@string/auth_password_hint"
+                    android:autofillHints="password"
                     android:inputType="textPassword"
+                    android:imeOptions="actionDone"
+                    android:saveEnabled="false"
                     android:maxLines="1"
                     android:paddingEnd="70dp" />
 
@@ -135,6 +140,16 @@
                 style="@style/Cnr.Primary"
                 android:id="@+id/entrar"
                 android:text="@string/cnr_entrar" />
+
+            <TextView
+                android:id="@+id/auth_feedback"
+                style="@style/Cnr.Body"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:accessibilityLiveRegion="polite"
+                android:textColor="@color/cnr_danger"
+                android:visibility="gone" />
 
             <Space
                 android:layout_width="1dp"

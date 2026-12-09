@@ -28,7 +28,9 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 style="@style/Cnr.Title"
-                android:text="@string/cnr_ola_lucas" />
+                android:id="@+id/saudacao_cliente"
+                android:text="@string/auth_greeting_generic"
+                tools:text="@string/cnr_ola_lucas" />
 
             <TextView
                 android:layout_width="match_parent"
