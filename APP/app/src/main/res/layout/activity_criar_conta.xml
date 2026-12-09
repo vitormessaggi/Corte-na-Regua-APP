@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/criar_conta"
+    android:background="@color/cnr_background">
+    <include
+        layout="@layout/cnr_header_access" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="18dp"
+            android:gravity="center_vertical">
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                style="@style/Cnr.Link"
+                android:id="@+id/voltar_entrar"
+                android:text="@string/cnr_voltar_para_entrar"
+                android:drawableStart="@drawable/cnr_back_active"
+                android:drawablePadding="8dp"
+                android:gravity="start|center_vertical"
+                android:paddingEnd="10dp" />
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="3dp" />
+
+            <FrameLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal">
+                <ImageView
+                    android:layout_width="106dp"
+                    android:layout_height="106dp"
+                    android:src="@drawable/logo_corte_na_regua"
+                    android:contentDescription="@null"
+                    android:background="@drawable/cnr_logo_large"
+                    android:clipToOutline="true"
+                    android:scaleType="fitCenter" />
+            </FrameLayout>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="16dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Title"
+                android:text="@string/cnr_crie_sua_conta"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal" />
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="7dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Body"
+                android:text="@string/cnr_preencha_seus_dados_para_agendar_seu_primeiro_corte"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal" />
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="20dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Label"
+                android:text="@string/cnr_nome_completo"
+                android:labelFor="@id/cadastro_nome" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:id="@+id/cadastro_nome"
+                    style="@style/Cnr.Input"
+                    android:hint="@string/cnr_seu_nome"
+                    android:inputType="textCapWords"
+                    android:maxLines="1" />
+            </FrameLayout>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Label"
+                android:text="@string/cnr_celular"
+                android:labelFor="@id/cadastro_celular" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:id="@+id/cadastro_celular"
+                    style="@style/Cnr.Input"
+                    android:hint="@string/cnr_11_99999_9999"
+                    android:inputType="phone"
+                    android:maxLines="1" />
+            </FrameLayout>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Label"
+                android:text="@string/cnr_e_mail"
+                android:labelFor="@id/cadastro_email" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:id="@+id/cadastro_email"
+                    style="@style/Cnr.Input"
+                    android:hint="@string/cnr_voce_exemplo_com"
+                    android:inputType="textEmailAddress"
+                    android:maxLines="1" />
+            </FrameLayout>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Label"
+                android:text="@string/cnr_senha"
+                android:labelFor="@id/cadastro_senha" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+                <androidx.appcompat.widget.AppCompatEditText
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:id="@+id/cadastro_senha"
+                    style="@style/Cnr.Input"
+                    android:hint="@string/cnr_pelo_menos_6_caracteres"
+                    android:inputType="textPassword"
+                    android:maxLines="1"
+                    android:paddingEnd="70dp" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    style="@style/Cnr.Link"
+                    android:id="@+id/cadastro_senha_mostrar"
+                    android:text="@string/cnr_mostrar"
+                    android:layout_gravity="end|center_vertical"
+                    android:paddingHorizontal="12dp"
+                    android:textSize="11sp" />
+            </FrameLayout>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="10dp" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:layout_width="match_parent"
+                android:layout_height="42dp"
+                style="@style/Cnr.Primary"
+                android:id="@+id/criar_conta_botao"
+                android:text="@string/cnr_criar_conta" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

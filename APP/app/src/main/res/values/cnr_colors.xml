@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cnr_background">#1A1816</color>
+    <color name="cnr_bar">#1E1B18</color>
+    <color name="cnr_panel">#24201C</color>
+    <color name="cnr_card">#24201C</color>
+    <color name="cnr_raised">#30271E</color>
+    <color name="cnr_border">#463A2D</color>
+    <color name="cnr_field_border">#584837</color>
+    <color name="cnr_divider">#39322B</color>
+    <color name="cnr_cream">#F5EBD9</color>
+    <color name="cnr_muted">#C9BAA6</color>
+    <color name="cnr_hint">#B4A18C</color>
+    <color name="cnr_orange">#E4A062</color>
+    <color name="cnr_orange_light">#FFBE84</color>
+    <color name="cnr_ink">#1B140D</color>
+    <color name="cnr_orange_disabled">#7C5B3B</color>
+    <color name="cnr_accent_surface">#392B20</color>
+    <color name="cnr_selected">#452F20</color>
+    <color name="cnr_green_surface">#34402E</color>
+    <color name="cnr_green">#B4D7A5</color>
+    <color name="cnr_neutral_surface">#493A30</color>
+    <color name="cnr_danger_surface">#4B2F27</color>
+    <color name="cnr_danger">#FFB09A</color>
+    <color name="cnr_hero">#18120E</color>
+</resources>
