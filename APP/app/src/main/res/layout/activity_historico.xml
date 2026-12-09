@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:id="@+id/historico"
+    android:background="@color/cnr_background">
+    <include
+        layout="@layout/cnr_header_client" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="20dp"
+            android:paddingTop="18dp"
+            android:paddingBottom="24dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Title"
+                android:text="@string/cnr_historico" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Cnr.Body"
+                android:text="@string/cnr_veja_seus_agendamentos_e_acompanhe_a_situacao_de_cad"
+                android:layout_marginTop="7dp" />
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="14dp" />
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        style="@style/Cnr.FilterActive"
+                        android:id="@+id/filtro_todos"
+                        android:text="@string/cnr_todos" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        style="@style/Cnr.Filter"
+                        android:id="@+id/filtro_confirmados"
+                        android:text="@string/cnr_confirmados"
+                        android:layout_marginStart="6dp" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        style="@style/Cnr.Filter"
+                        android:id="@+id/filtro_concluidos"
+                        android:text="@string/cnr_concluidos"
+                        android:layout_marginStart="6dp" />
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:layout_width="wrap_content"
+                        android:layout_height="34dp"
+                        style="@style/Cnr.Filter"
+                        android:id="@+id/filtro_cancelados"
+                        android:text="@string/cnr_cancelados"
+                        android:layout_marginStart="6dp" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="12dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="@drawable/cnr_card_highlight">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top">
+                    <LinearLayout
+                        android:layout_width="42dp"
+                        android:layout_height="46dp"
+                        android:orientation="vertical"
+                        android:background="@drawable/cnr_accent_surface"
+                        android:gravity="center">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.DateNumber"
+                            android:text="@string/cnr_9" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.DateMonth"
+                            android:text="@string/cnr_dez" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:paddingTop="3dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.Strong"
+                            android:text="@string/cnr_corte_barba" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.Small"
+                            android:text="@string/cnr_9_de_dez_16_30_rafael_lima"
+                            android:layout_marginTop="4dp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        style="@style/Cnr.BadgeGood"
+                        android:text="@string/cnr_confirmado" />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:layout_width="wrap_content"
+                    android:layout_height="34dp"
+                    style="@style/Cnr.DangerLink"
+                    android:id="@+id/cancelar_agendamento"
+                    android:text="@string/cnr_cancelar"
+                    android:layout_gravity="end"
+                    android:paddingStart="12dp" />
+            </LinearLayout>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="@drawable/cnr_card">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top">
+                    <LinearLayout
+                        android:layout_width="42dp"
+                        android:layout_height="46dp"
+                        android:orientation="vertical"
+                        android:background="@drawable/cnr_accent_surface"
+                        android:gravity="center">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.DateNumber"
+                            android:text="@string/cnr_30" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.DateMonth"
+                            android:text="@string/cnr_nov" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:paddingTop="3dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.Strong"
+                            android:text="@string/cnr_corte" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.Small"
+                            android:text="@string/cnr_30_de_nov_14_00_diego_alves"
+                            android:layout_marginTop="4dp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        style="@style/Cnr.BadgeNeutral"
+                        android:text="@string/cnr_concluido" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Space
+                android:layout_width="1dp"
+                android:layout_height="10dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp"
+                android:background="@drawable/cnr_card">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="top">
+                    <LinearLayout
+                        android:layout_width="42dp"
+                        android:layout_height="46dp"
+                        android:orientation="vertical"
+                        android:background="@drawable/cnr_accent_surface"
+                        android:gravity="center">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.DateNumber"
+                            android:text="@string/cnr_24" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.DateMonth"
+                            android:text="@string/cnr_nov" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_weight="1"
+                        android:layout_marginStart="10dp"
+                        android:paddingTop="3dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.Strong"
+                            android:text="@string/cnr_barba" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            style="@style/Cnr.Small"
+                            android:text="@string/cnr_24_de_nov_10_30_rafael_lima"
+                            android:layout_marginTop="4dp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        style="@style/Cnr.BadgeDanger"
+                        android:text="@string/cnr_cancelado" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@color/cnr_bar">
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/cnr_divider" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="6dp">
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1">
+                <androidx.appcompat.widget.AppCompatButton
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    style="@style/Cnr.Nav"
+                    android:id="@+id/nav_home"
+                    android:text="@string/cnr_inicio"
+                    android:drawableTop="@drawable/cnr_home" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp">
+                <androidx.appcompat.widget.AppCompatButton
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    style="@style/Cnr.Nav"
+                    android:id="@+id/nav_calendar_add"
+                    android:text="@string/cnr_agendar"
+                    android:drawableTop="@drawable/cnr_calendar_add" />
+            </FrameLayout>
+
+            <FrameLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="4dp">
+                <androidx.appcompat.widget.AppCompatButton
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    style="@style/Cnr.NavActive"
+                    android:id="@+id/nav_history"
+                    android:text="@string/cnr_historico"
+                    android:drawableTop="@drawable/cnr_history_active" />
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
